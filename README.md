@@ -361,4 +361,5 @@ the active schedule reflects.
 
 ## License
 
-Personal project — do what you want.
+MIT — see [LICENSE](LICENSE) for the full text. In short: do what you want with
+the code, just keep the copyright notice.
