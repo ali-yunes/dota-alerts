@@ -1,0 +1,23 @@
+"Dota 2 Integration Configuration"
+{
+    "uri"       "http://127.0.0.1:__PORT__/"
+    "timeout"   "2.0"
+    "buffer"    "0.5"
+    "throttle"  "1.0"
+    "heartbeat" "30.0"
+    "data"
+    {
+        "provider"      "1"
+        "map"           "1"
+        "player"        "0"
+        "hero"          "0"
+        "abilities"     "0"
+        "items"         "0"
+        "draft"         "0"
+        "wearables"     "0"
+    }
+    "auth"
+    {
+        "token"         "dota_alerts_local"
+    }
+}

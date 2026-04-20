@@ -1,0 +1,62 @@
+{
+    "patch": "7.41",
+    "rules": [
+        {
+            "eventType": "bountyRunes",
+            "kind": "periodic",
+            "first": 0,
+            "interval": 240,
+            "label": "Bounty runes spawning"
+        },
+        {
+            "eventType": "powerRunes",
+            "kind": "periodic",
+            "first": 120,
+            "interval": 120,
+            "label": "River rune spawning"
+        },
+        {
+            "eventType": "wisdomRunes",
+            "kind": "periodic",
+            "first": 420,
+            "interval": 420,
+            "label": "Wisdom rune spawning"
+        },
+        {
+            "eventType": "lotusPool",
+            "kind": "periodic",
+            "first": 180,
+            "interval": 180,
+            "label": "Lotus pool filling"
+        },
+        {
+            "eventType": "stackCamps",
+            "kind": "periodic",
+            "first": 53,
+            "interval": 60,
+            "label": "Stack camps now"
+        },
+        {
+            "eventType": "tormentor",
+            "kind": "oneshot",
+            "at": 1200,
+            "label": "Tormentors spawning"
+        },
+        {
+            "eventType": "roshan",
+            "kind": "dayNight",
+            "first": 900,
+            "interval": 300,
+            "oddLabel": "Roshan moves to bottom pit",
+            "evenLabel": "Roshan moves to top pit"
+        },
+        {
+            "eventType": "dayNight",
+            "kind": "dayNight",
+            "first": 300,
+            "interval": 300,
+            "oddLabel": "Night falls",
+            "evenLabel": "Day breaks"
+        }
+    ]
+}
